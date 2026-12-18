@@ -1,0 +1,219 @@
+{
+  "version": "0.1",
+  "canvas": {
+    "grid_size": 20
+  },
+  "lines": [
+    {
+      "id": "line_1",
+      "name": "みどり環状線",
+      "color": "#009944",
+      "width": 20,
+      "label_text_color": "#FFFFFF",
+      "label_bg_color": "#009944",
+      "label_border_color": "#000000"
+    },
+    {
+      "id": "line_2",
+      "name": "都心横断急行",
+      "color": "#E60012",
+      "width": 20,
+      "line_style": "stripe",
+      "label_text_color": "#FFFFFF",
+      "label_bg_color": "#E60012",
+      "label_border_color": "#000000"
+    },
+    {
+      "id": "line_3",
+      "name": "空港アクセス線",
+      "color": "#F39800",
+      "width": 20,
+      "cap_style": "round",
+      "line_style": "diagonal_stripe",
+      "label_bg_color": "#FEF3C7",
+      "label_border_color": "#F39800"
+    }
+  ],
+  "stations": [
+    {
+      "id": "st_1",
+      "name": "北ターミナル",
+      "x": 480,
+      "y": 140,
+      "label_pos": "top",
+      "style": "stadium",
+      "sub_name": "Kita Terminal",
+      "sub_label_pos": "top"
+    },
+    {
+      "id": "st_2",
+      "name": "東パーク",
+      "x": 800,
+      "y": 340,
+      "label_pos": "right",
+      "style": "stadium",
+      "sub_name": "Higashi Park",
+      "sub_label_pos": "right",
+      "stadium_angle": 90
+    },
+    {
+      "id": "st_3",
+      "name": "南ゲート",
+      "x": 480,
+      "y": 540,
+      "label_pos": "bottom",
+      "style": "stadium",
+      "sub_name": "Minami Gate",
+      "sub_label_pos": "bottom",
+      "sub_label_offset_x": -18
+    },
+    {
+      "id": "st_4",
+      "name": "西プラザ",
+      "x": 160,
+      "y": 340,
+      "label_pos": "left",
+      "style": "stadium",
+      "sub_name": "Nishi Plaza",
+      "stadium_angle": 90
+    },
+    {
+      "id": "st_5",
+      "name": "都心中央",
+      "x": 480,
+      "y": 340,
+      "label_pos": "top",
+      "style": "stadium",
+      "sub_name": "Central",
+      "sub_label_pos": "top"
+    },
+    {
+      "id": "st_6",
+      "name": "臨海公園",
+      "x": 680,
+      "y": 700,
+      "label_pos": "bottom_left",
+      "label_pos_manual": true,
+      "label_distance_offset": 16,
+      "sub_name": "Rinkai Park",
+      "sub_label_pos": "bottom"
+    },
+    {
+      "id": "st_7",
+      "name": "国際空港",
+      "x": 920,
+      "y": 700,
+      "label_pos": "bottom",
+      "style": "stadium",
+      "sub_name": "Intl Airport",
+      "sub_label_pos": "bottom"
+    },
+    {
+      "id": "st_8",
+      "name": "",
+      "x": 800,
+      "y": 140,
+      "label_pos": "top",
+      "style": "waypoint"
+    },
+    {
+      "id": "st_9",
+      "name": "",
+      "x": 800,
+      "y": 540,
+      "label_pos": "top",
+      "style": "waypoint"
+    },
+    {
+      "id": "st_10",
+      "name": "",
+      "x": 160,
+      "y": 540,
+      "label_pos": "top",
+      "style": "waypoint"
+    },
+    {
+      "id": "st_11",
+      "name": "",
+      "x": 160,
+      "y": 140,
+      "label_pos": "top",
+      "style": "waypoint"
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_1",
+      "line_id": "line_1",
+      "from_station_id": "st_1",
+      "to_station_id": "st_3",
+      "via_station_ids": [
+        "st_8",
+        "st_2",
+        "st_9"
+      ],
+      "label_offset_x": 106.99602500000003,
+      "label_offset_y": -212.5099375
+    },
+    {
+      "id": "seg_2",
+      "line_id": "line_1",
+      "from_station_id": "st_3",
+      "to_station_id": "st_1",
+      "via_station_ids": [
+        "st_10",
+        "st_4",
+        "st_11"
+      ],
+      "label_offset_x": -96.76888125000002,
+      "label_offset_y": -212.73708125,
+      "show_label": false
+    },
+    {
+      "id": "seg_3",
+      "line_id": "line_2",
+      "from_station_id": "st_4",
+      "to_station_id": "st_2",
+      "via_station_ids": [
+        "st_5"
+      ],
+      "label_offset_x": -160,
+      "label_offset_y": -44
+    },
+    {
+      "id": "seg_4",
+      "line_id": "line_3",
+      "from_station_id": "st_5",
+      "to_station_id": "st_7",
+      "via_station_ids": [
+        "st_3",
+        "st_6"
+      ],
+      "label_offset_x": 175,
+      "label_offset_y": 12
+    }
+  ],
+  "sub_font_family": "Segoe UI",
+  "sub_font_size": 12,
+  "legend": {
+    "visible": true,
+    "title": "路線凡例",
+    "x": 1040,
+    "y": 200,
+    "font_size": 14,
+    "swatch_shape": "rounded",
+    "show_border": true,
+    "width": 220
+  },
+  "texts": [
+    {
+      "id": "txt_1",
+      "text": "環状線・空港アクセス路線図",
+      "x": 140,
+      "y": 20,
+      "font_size": 26,
+      "bold": true,
+      "color": "#065F46"
+    }
+  ]
+}

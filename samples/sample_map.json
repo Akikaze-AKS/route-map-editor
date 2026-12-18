@@ -1,0 +1,174 @@
+{
+  "version": "0.1",
+  "canvas": {
+    "grid_size": 20
+  },
+  "lines": [
+    {
+      "id": "line_1",
+      "name": "中央本線",
+      "color": "#0072BC",
+      "width": 20,
+      "label_text_color": "#FFFFFF",
+      "label_bg_color": "#0072BC",
+      "label_border_color": "#000000"
+    },
+    {
+      "id": "line_2",
+      "name": "急行線",
+      "color": "#E60012",
+      "width": 20,
+      "line_style": "double",
+      "label_text_color": "#FFFFFF",
+      "label_bg_color": "#E60012",
+      "label_border_color": "#000000"
+    },
+    {
+      "id": "line_3",
+      "name": "環状南線",
+      "color": "#009944",
+      "width": 20,
+      "cap_style": "round",
+      "line_style": "diagonal_stripe"
+    }
+  ],
+  "stations": [
+    {
+      "id": "st_1",
+      "name": "中央",
+      "x": 100,
+      "y": 240,
+      "label_pos": "top",
+      "style": "stadium",
+      "sub_name": "Chuo",
+      "sub_label_pos": "top"
+    },
+    {
+      "id": "st_2",
+      "name": "東町",
+      "x": 340,
+      "y": 240,
+      "label_pos": "top_right",
+      "label_pos_manual": true,
+      "label_distance_offset": 20,
+      "label_angle": -30,
+      "sub_name": "Higashimachi",
+      "sub_label_pos": "bottom",
+      "pass_line_ids": [
+        "line_2"
+      ]
+    },
+    {
+      "id": "st_3",
+      "name": "東ターミナル",
+      "x": 640,
+      "y": 240,
+      "label_pos": "top",
+      "style": "stadium",
+      "sub_name": "Higashi Terminal",
+      "sub_label_placement": "inside"
+    },
+    {
+      "id": "st_4",
+      "name": "北丘",
+      "x": 880,
+      "y": 100,
+      "label_pos": "right",
+      "label_pos_manual": true,
+      "label_distance_offset": 10,
+      "sub_name": "Kitaoka",
+      "sub_label_pos": "bottom"
+    },
+    {
+      "id": "st_5",
+      "name": "港前",
+      "x": 880,
+      "y": 380,
+      "label_pos": "right",
+      "label_pos_manual": true,
+      "label_distance_offset": 10,
+      "sub_name": "Minato-mae",
+      "sub_label_pos": "bottom"
+    },
+    {
+      "id": "st_6",
+      "name": "南総合",
+      "x": 640,
+      "y": 520,
+      "label_pos": "bottom",
+      "style": "stadium",
+      "sub_name": "Minami Sogo",
+      "sub_label_pos": "right",
+      "stadium_angle": 90
+    },
+    {
+      "id": "st_7",
+      "name": "",
+      "x": 100,
+      "y": 520,
+      "label_pos": "top",
+      "style": "waypoint"
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_1",
+      "line_id": "line_1",
+      "from_station_id": "st_1",
+      "to_station_id": "st_4",
+      "via_station_ids": [
+        "st_2",
+        "st_3"
+      ],
+      "label_offset_x": 170,
+      "label_offset_y": -110
+    },
+    {
+      "id": "seg_2",
+      "line_id": "line_2",
+      "from_station_id": "st_1",
+      "to_station_id": "st_5",
+      "via_station_ids": [
+        "st_2",
+        "st_3"
+      ],
+      "label_offset_x": 249.01192500000002,
+      "label_offset_y": 123.49801250000002
+    },
+    {
+      "id": "seg_3",
+      "line_id": "line_3",
+      "from_station_id": "st_1",
+      "to_station_id": "st_3",
+      "via_station_ids": [
+        "st_7",
+        "st_6"
+      ],
+      "label_offset_x": -60,
+      "label_offset_y": 130
+    }
+  ],
+  "sub_font_family": "Segoe UI",
+  "sub_font_size": 12,
+  "legend": {
+    "visible": true,
+    "title": "路線案内",
+    "x": 1040,
+    "y": 180,
+    "font_size": 14,
+    "swatch_shape": "line",
+    "show_border": true,
+    "width": 210
+  },
+  "texts": [
+    {
+      "id": "txt_1",
+      "text": "中央エリア路線図",
+      "x": 80,
+      "y": 40,
+      "font_size": 28,
+      "bold": true,
+      "color": "#1E3A8A"
+    }
+  ]
+}

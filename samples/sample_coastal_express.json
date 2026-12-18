@@ -1,0 +1,183 @@
+{
+  "version": "0.1",
+  "canvas": {
+    "grid_size": 20
+  },
+  "lines": [
+    {
+      "id": "line_1",
+      "name": "普通",
+      "color": "#0072BC",
+      "width": 20,
+      "show_name": false,
+      "label_text_color": "#FFFFFF",
+      "label_bg_color": "#0072BC",
+      "label_border_color": "#000000"
+    },
+    {
+      "id": "line_2",
+      "name": "快速",
+      "color": "#009944",
+      "width": 20,
+      "line_style": "double",
+      "show_name": false,
+      "label_text_color": "#FFFFFF",
+      "label_bg_color": "#009944",
+      "label_border_color": "#000000"
+    },
+    {
+      "id": "line_3",
+      "name": "特急うみかぜ",
+      "color": "#E60012",
+      "width": 20,
+      "line_style": "diagonal_stripe",
+      "show_name": false,
+      "label_text_color": "#FFFFFF",
+      "label_bg_color": "#E60012",
+      "label_border_color": "#000000"
+    }
+  ],
+  "stations": [
+    {
+      "id": "st_1",
+      "name": "港町本駅",
+      "x": 120,
+      "y": 200,
+      "label_pos": "top",
+      "style": "stadium",
+      "sub_name": "Minatomachi",
+      "sub_label_placement": "inside"
+    },
+    {
+      "id": "st_2",
+      "name": "潮見",
+      "x": 360,
+      "y": 200,
+      "label_pos": "top_right",
+      "label_pos_manual": true,
+      "label_distance_offset": 30,
+      "label_angle": -35,
+      "sub_name": "Shiomi",
+      "sub_label_pos": "bottom",
+      "pass_line_ids": [
+        "line_2",
+        "line_3"
+      ]
+    },
+    {
+      "id": "st_3",
+      "name": "白浜",
+      "x": 600,
+      "y": 200,
+      "label_pos": "top_right",
+      "label_pos_manual": true,
+      "label_distance_offset": 30,
+      "label_angle": -35,
+      "sub_name": "Shirahama",
+      "sub_label_pos": "bottom",
+      "pass_line_ids": [
+        "line_3"
+      ]
+    },
+    {
+      "id": "st_4",
+      "name": "",
+      "x": 840,
+      "y": 200,
+      "label_pos": "top",
+      "style": "waypoint"
+    },
+    {
+      "id": "st_5",
+      "name": "岬温泉",
+      "x": 840,
+      "y": 400,
+      "label_pos": "right",
+      "label_pos_manual": true,
+      "label_distance_offset": 20,
+      "sub_name": "Misaki Onsen",
+      "sub_label_pos": "bottom",
+      "pass_line_ids": [
+        "line_3"
+      ]
+    },
+    {
+      "id": "st_6",
+      "name": "海浜リゾート",
+      "x": 840,
+      "y": 600,
+      "label_pos": "bottom",
+      "style": "stadium",
+      "sub_name": "Seaside Resort",
+      "sub_label_pos": "bottom",
+      "sub_label_placement": "inside"
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_1",
+      "line_id": "line_1",
+      "from_station_id": "st_1",
+      "to_station_id": "st_6",
+      "via_station_ids": [
+        "st_2",
+        "st_3",
+        "st_4",
+        "st_5"
+      ],
+      "label_offset_x": -260,
+      "label_offset_y": 90
+    },
+    {
+      "id": "seg_2",
+      "line_id": "line_2",
+      "from_station_id": "st_1",
+      "to_station_id": "st_6",
+      "via_station_ids": [
+        "st_2",
+        "st_3",
+        "st_4",
+        "st_5"
+      ],
+      "label_offset_x": -150,
+      "label_offset_y": 90
+    },
+    {
+      "id": "seg_3",
+      "line_id": "line_3",
+      "from_station_id": "st_1",
+      "to_station_id": "st_6",
+      "via_station_ids": [
+        "st_2",
+        "st_3",
+        "st_4",
+        "st_5"
+      ],
+      "label_offset_x": 10,
+      "label_offset_y": 90
+    }
+  ],
+  "sub_font_family": "Segoe UI",
+  "sub_font_size": 12,
+  "legend": {
+    "visible": true,
+    "title": "種別案内",
+    "x": 120,
+    "y": 380,
+    "font_size": 15,
+    "swatch_shape": "line",
+    "show_border": true,
+    "width": 230
+  },
+  "texts": [
+    {
+      "id": "txt_1",
+      "text": "海浜エクスプレス路線図",
+      "x": 100,
+      "y": 30,
+      "font_size": 28,
+      "bold": true,
+      "color": "#0C4A6E"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# PyInstaller build artifacts (upload dist/RouteMapEditor.exe via GitHub Releases)
+build/
+dist/
+
+# Local working maps & exported images in project root (keep samples/)
+/route_map*.json
+/route_map*.png
+/route_map*.svg
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
