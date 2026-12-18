@@ -1,0 +1,23 @@
+name: Build macOS App
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build RouteMapEditor.app
+        run: |
+          chmod +x scripts/build_macos.sh
+          ./scripts/build_macos.sh
+          cd dist && zip -r RouteMapEditor-macOS.zip RouteMapEditor.app
+      - name: Upload macOS Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: RouteMapEditor-macOS
+          path: dist/RouteMapEditor-macOS.zip
